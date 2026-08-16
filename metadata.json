@@ -1,0 +1,6 @@
+{
+  "name": "Sổ Tay Giáo Viên Số - Dạy Tốt Mỗi Ngày",
+  "description": "Hệ thống trợ lý số, sổ tay nghề nghiệp, quản lý lớp học, theo dõi tiến bộ học sinh và kho học liệu toàn diện dành cho giáo viên mầm non, tiểu học, THCS, THPT. Bản quyền tác giả: Thầy Trần Đông (0944562096).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
